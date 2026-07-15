@@ -1,0 +1,70 @@
+# ---- Environments / secrets ----
+.env
+*/.env
+**/.env
+.env.*
+!.env.example
+
+# ---- Python ----
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# venvs
+venv/
+.venv/
+env/
+ENV/
+*/venv/
+*/.venv/
+
+# ---- Django ----
+*.sqlite3
+db.sqlite3
+db.sqlite3-journal
+staticfiles/
+media/
+*.log
+local_settings.py
+
+# migrations (uncomment if you don't want to track them)
+# migrations/
+
+# ---- PyCharm / IDE ----
+.idea/
+*.iml
+
+# ---- VS Code ----
+.vscode/
+
+# ---- OS junk ----
+.DS_Store
+Thumbs.db
+
+# ---- Node / frontend (if any tooling gets added later) ----
+node_modules/
+npm-debug.log*
+
+# ---- Misc caches ----
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.cache

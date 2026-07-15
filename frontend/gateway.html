@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Full Gateway | Research AI Studio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div>
+        <a class="brand" href="dashboard.html">Research AI Studio</a>
+        <p class="subtext">Accelerate research discovery</p>
+      </div>
+      <nav class="site-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="literature.html">Literature</a>
+        <a href="gap-finder.html">Gap Finder</a>
+        <a href="paper-generator.html">Paper Gen</a>
+        <a href="summarizer.html">Summarizer</a>
+        <a class="active" href="gateway.html">Gateway</a>
+      </nav>
+      <button id="logout-button" class="button button-secondary">Logout</button>
+    </header>
+
+    <main class="page-body">
+      <section class="tool-panel glass-card fade-in-up">
+        <div class="tool-header">
+          <h1>🚀 Research Gateway</h1>
+          <p>Run the complete end-to-end research pipeline—from your initial topic input through literature review, gap analysis, and final paper generation in a single unified workflow.</p>
+        </div>
+        <div class="form-block">
+          <input id="gateway-topic" type="text" placeholder="e.g., Sustainable Energy Solutions" />
+          <button id="gateway-button" class="button button-primary">Launch Full Workflow</button>
+        </div>
+        <div id="gateway-result" class="result-box">Results will appear here after workflow completion.</div>
+      </section>
+    </main>
+  </div>
+
+<script src="app.js?v=999"></script>
+</body>
+</html>

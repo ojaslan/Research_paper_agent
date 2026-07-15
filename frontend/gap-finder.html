@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gap Finder | Research AI Studio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div>
+        <a class="brand" href="dashboard.html">Research AI Studio</a>
+        <p class="subtext">Accelerate research discovery</p>
+      </div>
+      <nav class="site-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="literature.html">Literature</a>
+        <a class="active" href="gap-finder.html">Gap Finder</a>
+        <a href="paper-generator.html">Paper Gen</a>
+        <a href="summarizer.html">Summarizer</a>
+        <a href="gateway.html">Gateway</a>
+      </nav>
+      <button id="logout-button" class="button button-secondary">Logout</button>
+    </header>
+
+    <main class="page-body">
+      <section class="tool-panel glass-card fade-in-up">
+        <div class="tool-header">
+          <h1>🔍 Gap Finder</h1>
+          <p>Analyze your topic to identify research gaps, unmet challenges, and innovation opportunities in your field.</p>
+        </div>
+        <div class="form-block">
+          <input id="gap-topic" type="text" placeholder="e.g., Quantum Computing Applications" />
+          <button id="gap-button" class="button button-primary">Analyze Gaps</button>
+        </div>
+        <div id="gap-result" class="result-box">Results will appear here after analysis.</div>
+      </section>
+    </main>
+  </div>
+
+<script src="app.js?v=999"></script>
+</body>
+</html>

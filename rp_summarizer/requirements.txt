@@ -1,0 +1,6 @@
+django
+djangorestframework
+pdfplumber
+langchain-groq
+django-cors-headers
+python-dotenv

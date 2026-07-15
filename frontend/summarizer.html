@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PDF Summarizer | Research AI Studio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="page-shell">
+    
+    <header class="site-header">
+      <div>
+        <a class="brand" href="dashboard.html">Research AI Studio</a>
+        <p class="subtext">Accelerate research discovery</p>
+      </div>
+
+      <nav class="site-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="literature.html">Literature</a>
+        <a href="gap-finder.html">Gap Finder</a>
+        <a href="paper-generator.html">Paper Gen</a>
+        <a class="active" href="summarizer.html">Summarizer</a>
+        <a href="gateway.html">Gateway</a>
+      </nav>
+
+      <button id="logout-button" class="button button-secondary">Logout</button>
+    </header>
+
+    <main class="page-body">
+      <section class="tool-panel glass-card fade-in-up">
+
+        <div class="tool-header">
+          <h1>📄 PDF Summarizer</h1>
+          <p>Upload a PDF and generate an AI-powered summary instantly.</p>
+        </div>
+
+        <!-- 🔥 IMPORTANT PART -->
+        <div class="form-block">
+          <input id="pdf-file" type="file" accept="application/pdf" />
+          <button id="pdf-button" class="button button-primary">
+            Upload & Summarize
+          </button>
+        </div>
+
+        <div id="pdf-result" class="result-box">
+          Summary will appear here after processing.
+        </div>
+
+      </section>
+    </main>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

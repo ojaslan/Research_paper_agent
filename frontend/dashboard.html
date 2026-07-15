@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research AI Studio | Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header dashboard-header">
+      <div>
+        <a class="brand" href="dashboard.html">Research AI Studio</a>
+        <p class="subtext">Professional AI research workspace</p>
+      </div>
+      <button id="logout-button" class="button button-secondary">Logout</button>
+    </header>
+
+    <main>
+      <section class="dashboard-hero glass-card fade-in-up">
+        <div>
+          <h1 id="welcome-message">Welcome</h1>
+          <p>Use the secure dashboard to access every research tool, workflow, and summary quickly.</p>
+        </div>
+      </section>
+
+      <section class="dashboard-grid">
+        <article class="tool-card glass-card">
+          <div class="tool-icon">📚</div>
+          <h2>Literature Review</h2>
+          <p>Generate a structured literature review from any research topic.</p>
+          <a class="button button-primary" href="literature.html">Open</a>
+        </article>
+
+        <article class="tool-card glass-card">
+          <div class="tool-icon">🔍</div>
+          <h2>Gap Finder</h2>
+          <p>Discover research gaps and unmet innovation opportunities.</p>
+          <a class="button button-primary" href="gap-finder.html">Open</a>
+        </article>
+
+        <article class="tool-card glass-card">
+          <div class="tool-icon">📝</div>
+          <h2>Paper Generator</h2>
+          <p>Create a full research paper outline with one prompt.</p>
+          <a class="button button-primary" href="paper-generator.html">Open</a>
+        </article>
+
+        <article class="tool-card glass-card">
+          <div class="tool-icon">📄</div>
+          <h2>PDF Summarizer</h2>
+          <p>Upload PDFs and generate concise executive summaries.</p>
+          <a class="button button-primary" href="summarizer.html">Open</a>
+        </article>
+
+        <article class="tool-card glass-card featured-card">
+          <div class="tool-icon">🚀</div>
+          <h2>Full Gateway</h2>
+          <p>Run the complete research pipeline from topic input to final output.</p>
+          <a class="button button-primary" href="gateway.html">Launch</a>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js?v=999"></script>
+</body>
+</html>
